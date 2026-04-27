@@ -7,7 +7,7 @@ body {
 }
 
 header {
-    background-color: #8B0000;
+    background-color: #3d1600;
     color: white;
     text-align: center;
     padding: 20px 0;
@@ -32,7 +32,7 @@ section {
 }
 
 section h2 {
-    color: #8B0000;
+    color: #4e1600;
 }
 
 ul {
@@ -57,6 +57,6 @@ ol {
 footer {
     text-align: center;
     padding: 10px;
-    background-color: #8B0000;
+    background-color: #2b1500;
     color: white;
 }
